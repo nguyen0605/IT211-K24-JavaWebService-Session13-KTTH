@@ -1,0 +1,7 @@
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\LibraryApplication.java
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\entity\Book.java
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\exception\BookNotFoundException.java
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\exception\GlobalExceptionHandler.java
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\service\BookService.java
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\repository\BookRepository.java
+C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss13\base-project-ss13\src\main\java\com\example\library\controller\BookController.java
